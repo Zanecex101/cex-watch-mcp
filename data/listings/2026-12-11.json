@@ -1,0 +1,86 @@
+{
+  "exchanges": {
+    "binance": {
+      "error": null,
+      "pair_count": 1393,
+      "pairs_sample": [
+        "ETHBTC",
+        "LTCBTC",
+        "BNBBTC",
+        "BNBETH",
+        "BTCUSDT",
+        "ETHUSDT",
+        "LINKBTC",
+        "LINKETH",
+        "ZECBTC",
+        "ZECETH"
+      ]
+    },
+    "bybit": {
+      "error": null,
+      "pair_count": 490,
+      "pairs_sample": [
+        "BTCUSDT",
+        "ETHUSDT",
+        "XRPUSDT",
+        "ETHBTC",
+        "XRPBTC",
+        "DOTUSDT",
+        "XLMUSDT",
+        "LTCUSDT",
+        "DOGEUSDT",
+        "CHZUSDT"
+      ]
+    },
+    "coinbase": {
+      "error": null,
+      "pair_count": 498,
+      "pairs_sample": [
+        "ZEC-USD",
+        "AXIS-USD",
+        "PONS-USD",
+        "XRP-USD",
+        "AERO-USD",
+        "XTZ-BTC",
+        "USDT-USD",
+        "STX-USD",
+        "YFI-USD",
+        "FIL-USD"
+      ]
+    },
+    "kraken": {
+      "error": null,
+      "pair_count": 1335,
+      "pairs_sample": [
+        "0GEUR",
+        "0GUSD",
+        "1INCHEUR",
+        "1INCHUSD",
+        "2ZEUR",
+        "2ZUSD",
+        "AAVEETH",
+        "AAVEEUR",
+        "AAVEGBP",
+        "AAVEUSD"
+      ]
+    },
+    "okx": {
+      "error": null,
+      "pair_count": 1253,
+      "pairs_sample": [
+        "BTC-PLN",
+        "ETH-PLN",
+        "USDC-PLN",
+        "USDT-SGD",
+        "USDC-SGD",
+        "USDG-SGD",
+        "BTC-AUD",
+        "ETH-AUD",
+        "SOL-AUD",
+        "XRP-AUD"
+      ]
+    }
+  },
+  "generated_at": "2026-12-11T14:51:15.495318+00:00",
+  "snapshot_date": "2026-12-11"
+}

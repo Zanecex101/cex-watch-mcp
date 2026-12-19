@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T05:00:55.797442+00:00",
-  "snapshot_date": "2026-12-18",
+  "generated_at": "2026-12-19T04:54:12.560183+00:00",
+  "snapshot_date": "2026-12-19",
   "summary": [
     {
-      "api_latency_ms": 38,
+      "api_latency_ms": 32,
       "exchange": "binance",
       "healthy": true,
       "maker_bps": 10.0,
@@ -11,15 +11,15 @@
       "taker_bps": 10.0
     },
     {
-      "api_latency_ms": 40,
+      "api_latency_ms": 42,
       "exchange": "okx",
       "healthy": true,
       "maker_bps": 8.0,
-      "pair_count": 1252,
+      "pair_count": 1256,
       "taker_bps": 10.0
     },
     {
-      "api_latency_ms": 25,
+      "api_latency_ms": 39,
       "exchange": "bybit",
       "healthy": true,
       "maker_bps": 10.0,
@@ -27,7 +27,7 @@
       "taker_bps": 10.0
     },
     {
-      "api_latency_ms": 534,
+      "api_latency_ms": 205,
       "exchange": "coinbase",
       "healthy": true,
       "maker_bps": 60.0,
@@ -35,7 +35,7 @@
       "taker_bps": 80.0
     },
     {
-      "api_latency_ms": 55,
+      "api_latency_ms": 83,
       "exchange": "kraken",
       "healthy": true,
       "maker_bps": 25.0,
